@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Kaggle data (each member downloads it from Kaggle)
+data/
+
+# Model weights (too large for GitHub)
+*.h5
+*.keras
+*.pt
+*.pth
